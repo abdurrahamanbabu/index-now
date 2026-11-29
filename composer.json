@@ -1,0 +1,71 @@
+{
+    "name": "abdur-rahaman/index-now",
+    "description": "A lightweight Laravel package for seamless IndexNow API integration, enabling automatic URL submission to supported search engines whenever your website content is published, updated, or deleted.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "indexnow",
+        "seo",
+        "search-engines",
+        "bing",
+        "yandex",
+        "url-submission",
+        "indexing"
+    ],
+    "authors": [
+        {
+            "name": "Abdur Rahaman",
+            "email": "abdur.babu84@gmail.com",
+            "homepage": "https://abdurrahaman.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/abdur-rahaman/index-now",
+    "support": {
+        "issues": "https://github.com/abdur-rahaman/index-now/issues",
+        "source": "https://github.com/abdur-rahaman/index-now"
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0",
+        "mockery/mockery": "^1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "AbdurRahaman\\IndexNow\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AbdurRahaman\\IndexNow\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AbdurRahaman\\IndexNow\\IndexNowServiceProvider"
+            ],
+            "aliases": {
+                "IndexNow": "AbdurRahaman\\IndexNow\\Facades\\IndexNow"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist",
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
