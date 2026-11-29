@@ -21,8 +21,8 @@ A lightweight, developer-friendly Laravel package for seamless [IndexNow](https:
 
 ## Requirements
 
-- PHP 8.1+
-- Laravel 10.x, 11.x, or 12.x
+- PHP 8.1+ (PHP 8.3+ required for Laravel 13)
+- Laravel 10.x, 11.x, 12.x, or 13.x
 
 ## Installation
 
